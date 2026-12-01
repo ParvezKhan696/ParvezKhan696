@@ -19,6 +19,8 @@ Product Development Engineer at Anora since September 2024. Hands-on experience 
 
 ## Engineering portfolio
 
+[Explore the Semiconductor Engineering Portfolio](https://github.com/ParvezKhan696/Semiconductor-Engineering-Portfolio) — project documentation, architecture diagrams and technical examples.
+
 Python applications for semiconductor test development, characterization and digital debugging.
 
 | Project | Engineering application |
