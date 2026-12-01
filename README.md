@@ -1,50 +1,42 @@
 # Parvez Khan
 
-**ATE Test Engineer | Semiconductor Test Development | Mixed-Signal & RF | Test Automation**
+**ATE Test Engineer | Semiconductor Test Development | Mixed-Signal & RF Characterization**
 
-Bengaluru, India · [LinkedIn](https://www.linkedin.com/in/parvez-6361-khan/)
+Bengaluru, India · [LinkedIn](https://www.linkedin.com/in/parvez-6361-khan/) · [Engineering portfolio](https://github.com/ParvezKhan696/Semiconductor-Engineering-Portfolio)
 
-Product Development Engineer at Anora since September 2024. Hands-on experience in semiconductor test program development, silicon characterization, production testing and hardware/software debugging on Advantest V93000.
+Product Development Engineer at Anora since September 2024, working on Advantest V93000 test development, silicon characterization, production testing and measurement debugging.
 
-## Engineering experience
+## Selected engineering projects
 
-| Domain | Experience |
+| Project | Technical focus |
 |---|---|
-| RF & GNSS | Receiver IF gain, channel control, PLL/FLL frequency measurements, FFT and IQ analysis, frequency response and spectral debugging |
-| Analog & mixed-signal | ADC characterization and calibration, peak-to-peak measurements, gain, harmonics, common-mode measurements and bandwidth |
-| Digital & embedded test | JTAG bring-up, ARM debug access (DPACC/APACC), register read/write verification, embedded flash programming, HEX/checksum validation, scan and MBIST integration |
-| DC & power | Continuity, leakage, IDDQ, high-voltage trimming, DPS power sequencing and timing verification |
-| Production & characterization | Wafer probe, final test, multisite debugging, GR&R, measurement correlation, test-time optimization and STDF datalog investigation |
-| Test program infrastructure | C++ test methods, digital capture, pin configuration, levels, timing, patterns, test flows and test tables |
+| [ILA Waveform Viewer](https://github.com/ParvezKhan696/Semiconductor-Engineering-Portfolio/tree/main/02-ILA-Waveform-Viewer) | Vivado CSV/VCD/ILA visualization, GUI/CLI and SmarTest timing template generation |
+| [JTAG Protocol Decoder](https://github.com/ParvezKhan696/Semiconductor-Engineering-Portfolio/tree/main/03-JTAG-Protocol-Decoder) | ARM debug transactions, TAP reconstruction, response tracking and memory analysis |
+| [STDF Analysis Dashboard](https://github.com/ParvezKhan696/Semiconductor-Engineering-Portfolio/tree/main/01-STDF-Analysis) | Native STDF parsing, device yield, bin analysis and process capability |
+| [RF IQ Analyzer](https://github.com/ParvezKhan696/Semiconductor-Engineering-Portfolio/tree/main/04-RF-IQ-Analysis) | Complex signal analysis, swept-frequency gain, bandwidth and ripple |
 
-## Engineering portfolio
+Project documentation and illustrative examples are public; application source repositories are private.
 
-[Explore the Semiconductor Engineering Portfolio](https://github.com/ParvezKhan696/Semiconductor-Engineering-Portfolio) — project documentation, architecture diagrams and technical examples.
+## Semiconductor engineering experience
 
-Python applications for semiconductor test development, characterization and digital debugging.
+- **Analog and mixed-signal:** ADC characterization and calibration, gain, harmonics, peak-to-peak and common-mode measurements.
+- **RF:** GNSS receiver IF gain, channel control, PLL/FLL frequency measurements, FFT and IQ analysis.
+- **Digital and embedded:** JTAG bring-up, ARM debug access, flash programming, scan and MBIST integration.
+- **DC and power:** Continuity, leakage, IDDQ, high-voltage trimming and DPS power sequencing.
+- **Production test:** Wafer probe, final test, multisite debugging, GR&R, correlation, STDF analysis and test-time optimization.
 
-| Project | Engineering application |
-|---|---|
-| STDF Analysis Dashboard | Native STDF parsing, device yield, bin analysis, process capability and CSV reporting |
-| ILA Waveform Viewer | CSV/VCD/ILA visualization, capture selection and V93000 EQNSET/WAVETBL generation |
-| JTAG Protocol Decoder | TAP reconstruction, ARM DPACC/APACC decoding, response tracking and memory reconstruction |
-| RF IQ Analyzer | Swept-frequency characterization, FFT analysis, gain, bandwidth and passband ripple |
-
-Source repositories are currently private.
+[Detailed ATE engineering experience](https://github.com/ParvezKhan696/Semiconductor-Engineering-Portfolio/tree/main/05-ATE-Engineering)
 
 ## Technical toolkit
 
-- **ATE:** Advantest V93000, SmarTest 7 / 8, wafer probers, Multitest final-test handlers
-- **Programming:** C, C++, Python (fundamentals)
-- **Development:** Git, Linux
-- **Instrumentation:** Oscilloscope, spectrum analyzer, AWG, digitizer, DPS
-- **Protocols:** JTAG, ARM debug access, SPI, I2C, UART, AMBA fundamentals
-- **Data & measurement:** STDF, FFT, IQ processing, GR&R, correlation
+| Area | Tools |
+|---|---|
+| ATE | Advantest V93000, SmarTest 7/8, wafer probers, Multitest handlers |
+| Programming | C, C++, Python |
+| Development | Git, Linux |
+| Instrumentation | Oscilloscope, spectrum analyzer, AWG, digitizer, DPS |
+| Test infrastructure | Pin configuration, levels, timing, patterns, test flows and C++ test methods |
 
 ## Education
 
-B.Tech — Electrical and Electronics Engineering, JSS Science and Technology University, Mysuru (2024).
-
----
-
-Public portfolio materials are intended to demonstrate engineering principles using independent implementations and synthetic or public data. Proprietary test programs, customer device information and production datalogs are excluded.
+B.Tech in Electrical and Electronics Engineering — JSS Science and Technology University, Mysuru (2024).
