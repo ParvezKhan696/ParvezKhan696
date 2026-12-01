@@ -1,60 +1,46 @@
-# Parvez Khan 👨‍💼
+# Parvez Khan
 
-📧 Email: mushraf696@gmail.com
-📱 Mobile: 6361936306
-📍 Location: Bengaluru, India
+**ATE Test Engineer | Semiconductor Test Development | Mixed-Signal & RF | Test Automation**
 
-## Skills Summary 🛠️
+Bengaluru, India · [LinkedIn](https://www.linkedin.com/in/parvez-6361-khan/)
 
-- **Programming Languages:** Verilog HDL, System Verilog HDL, C
-- **Verification Technologies:** System Verilog (Coverage + Assertions), UVM
-- **Scripting:** Perl
-- **IDEs:** Vivado Design Suite, EDA Playground, Arduino, Turbo C
-- **Communication Interfaces Protocol:** AMBA (APB, AHB, AXI), I2C, SPI, RS232, UART
-- **Operating Systems:** Windows, Linux
+Product Development Engineer at Anora since September 2024. Hands-on experience in semiconductor test program development, silicon characterization, production testing and hardware/software debugging on Advantest V93000.
 
-## Experience 💼
+## Engineering experience
 
-### VLSI FOR ALL (Dec 2022 – Sep 2023)
-**Internship Trainee**
-- Digital Design, STA, Verilog, LINT, AMBA, System Verilog, Low Power Design, UVM
-- Worked on different projects
+| Domain | Experience |
+|---|---|
+| RF & GNSS | Receiver IF gain, channel control, PLL/FLL frequency measurements, FFT and IQ analysis, frequency response and spectral debugging |
+| Analog & mixed-signal | ADC characterization and calibration, peak-to-peak measurements, gain, harmonics, common-mode measurements and bandwidth |
+| Digital & embedded test | JTAG bring-up, ARM debug access (DPACC/APACC), register read/write verification, embedded flash programming, HEX/checksum validation, scan and MBIST integration |
+| DC & power | Continuity, leakage, IDDQ, high-voltage trimming, DPS power sequencing and timing verification |
+| Production & characterization | Wafer probe, final test, multisite debugging, GR&R, measurement correlation, test-time optimization and STDF datalog investigation |
+| Test program infrastructure | C++ test methods, digital capture, pin configuration, levels, timing, patterns, test flows and test tables |
 
-### ATRIA BRINDAVAN POWER PRIVATE LIMITED (Aug 2023 – Sep 2023)
-**Intern Trainee**
-- Power generation method and overall power plant design
-- Learned about various generators, equipment measurement, power transmission, and control systems
+## Engineering utilities
 
-### CENTRAL RAILWAY WORKSHOP, MYSORE (Nov 2019 - Dec 2019)
-**Junior Engineering Intern**
-- Acquired knowledge of train's electrical components, safety systems, and controls
-- Familiarity with alternators, transformers, and mechanical elements
+Tools developed or used in engineering workflows. Descriptions below are a portfolio inventory; source code is not currently linked or represented as publicly available.
 
-### KIRLOSKAR ELECTRIC CO.LTD (Jan 2020 - Feb 2020)
-**Junior Engineer Intern**
-- Worked on transformer winding design, insulation materials, and circuit breakers
+| Utility | Purpose |
+|---|---|
+| STDF Analyzer | Semiconductor datalog inspection, test results, limits, site-level analysis and failure investigation |
+| ILA Viewer / JTAG Decoder | Inspection of captured digital transactions and reconstruction of JTAG debug-access sequences, addresses and data |
+| RF IQ / Frequency Response Analysis | Python-based spectral and gain analysis, FFT scaling, windowing and frequency-response plotting |
+| STDF Correction & Serialization Utilities | Targeted datalog corrections, limit validation and device identification workflows |
 
-## Projects 🚀
+## Technical toolkit
 
-- **DESIGN OF A 16-BIT RISC PROCESSOR USING VERILOG HDL**
-  - Implemented in Verilog and verified using Xilinx VIVADO
+- **ATE:** Advantest V93000, SmarTest 7 / 8, wafer probers, Multitest final-test handlers
+- **Programming:** C, C++, Python (fundamentals)
+- **Development:** Git, Linux
+- **Instrumentation:** Oscilloscope, spectrum analyzer, AWG, digitizer, DPS
+- **Protocols:** JTAG, ARM debug access, SPI, I2C, UART, AMBA fundamentals
+- **Data & measurement:** STDF, FFT, IQ processing, GR&R, correlation
 
-- **DESIGN AND VERIFICATION OF APB RAM**
-  - Developed RTL for APB Slave RAM and verified functionality with 100% coverage
+## Education
 
-- **DESIGN AND VERIFICATION OF SYNCHRONOUS FIFO**
-  - Designed RTL for Synchronous FIFO and verified read/write operations with full and empty conditions
+B.Tech — Electrical and Electronics Engineering, JSS Science and Technology University, Mysuru (2024).
 
-- **DESIGN AND VERIFICATION OF UART PROTOCOL**
-  - Designed RTL for UART Protocol and verified transmission & reception operations with 100% functional coverage
+---
 
-## Education 🎓
-
-- **JSS SCIENCE AND TECHNOLOGY UNIVERSITY, Karnataka, India**
-  - Bachelor of Technology in Electronics and Electrical Engineering; GPA: 8.45 (Jan 2022 - May 2024)
-
-- **GOVT.CPC POLYTECHNIC, MYSORE, Karnataka, India**
-  - Diploma in Electrical And Electronics; GPA: 9.08 (July 2017 – Nov 2020)
-
-- **CAMBRIDGE PUBLIC SCHOOL, RANEBENNUR, Karnataka, India**
-  - SSC; GPA: 9.8 (Jun 2016 – Mar 2017)
+Public portfolio materials are intended to demonstrate engineering principles using independent implementations and synthetic or public data. Proprietary test programs, customer device information and production datalogs are excluded.
