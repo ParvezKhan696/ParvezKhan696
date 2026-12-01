@@ -17,16 +17,18 @@ Product Development Engineer at Anora since September 2024. Hands-on experience 
 | Production & characterization | Wafer probe, final test, multisite debugging, GR&R, measurement correlation, test-time optimization and STDF datalog investigation |
 | Test program infrastructure | C++ test methods, digital capture, pin configuration, levels, timing, patterns, test flows and test tables |
 
-## Engineering utilities
+## Engineering portfolio
 
-Tools developed or used in engineering workflows. Descriptions below are a portfolio inventory; source code is not currently linked or represented as publicly available.
+Independent Python prototypes using synthetic data, inspired by semiconductor engineering workflows. These are not the original workplace applications.
 
-| Utility | Purpose |
+| Repository | Current implementation |
 |---|---|
-| STDF Analyzer | Semiconductor datalog inspection, test results, limits, site-level analysis and failure investigation |
-| ILA Viewer / JTAG Decoder | Inspection of captured digital transactions and reconstruction of JTAG debug-access sequences, addresses and data |
-| RF IQ / Frequency Response Analysis | Python-based spectral and gain analysis, FFT scaling, windowing and frequency-response plotting |
-| STDF Correction & Serialization Utilities | Targeted datalog corrections, limit validation and device identification workflows |
+| [STDF Analyzer](https://github.com/ParvezKhan696/STDF-Analyzer) | Normalized parametric CSV analysis, measurement pass rates and site statistics |
+| [ILA Viewer](https://github.com/ParvezKhan696/ILA-Viewer) | Digital CSV capture visualization and waveform export |
+| [JTAG Protocol Decoder](https://github.com/ParvezKhan696/JTAG-Protocol-Decoder) | ARM JTAG-DP request field decoding |
+| [RF IQ Analyzer](https://github.com/ParvezKhan696/RF-IQ-Analyzer) | Complex FFT, windowing and coherent gain correction |
+
+See each repository for installation instructions, examples and current limitations.
 
 ## Technical toolkit
 
