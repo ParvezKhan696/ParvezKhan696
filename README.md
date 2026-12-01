@@ -19,16 +19,16 @@ Product Development Engineer at Anora since September 2024. Hands-on experience 
 
 ## Engineering portfolio
 
-Independent Python prototypes using synthetic data, inspired by semiconductor engineering workflows. These are not the original workplace applications.
+Python applications for semiconductor test development, characterization and digital debugging.
 
-| Repository | Current implementation |
+| Project | Engineering application |
 |---|---|
-| [STDF Analyzer](https://github.com/ParvezKhan696/STDF-Analyzer) | Normalized parametric CSV analysis, measurement pass rates and site statistics |
-| [ILA Viewer](https://github.com/ParvezKhan696/ILA-Viewer) | Digital CSV capture visualization and waveform export |
-| [JTAG Protocol Decoder](https://github.com/ParvezKhan696/JTAG-Protocol-Decoder) | ARM JTAG-DP request field decoding |
-| [RF IQ Analyzer](https://github.com/ParvezKhan696/RF-IQ-Analyzer) | Complex FFT, windowing and coherent gain correction |
+| STDF Analysis Dashboard | Native STDF parsing, device yield, bin analysis, process capability and CSV reporting |
+| ILA Waveform Viewer | CSV/VCD/ILA visualization, capture selection and V93000 EQNSET/WAVETBL generation |
+| JTAG Protocol Decoder | TAP reconstruction, ARM DPACC/APACC decoding, response tracking and memory reconstruction |
+| RF IQ Analyzer | Swept-frequency characterization, FFT analysis, gain, bandwidth and passband ripple |
 
-See each repository for installation instructions, examples and current limitations.
+Source repositories are currently private.
 
 ## Technical toolkit
 
